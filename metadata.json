@@ -1,0 +1,6 @@
+{
+  "name": "KinoStream IPTV",
+  "description": "Simple, high-clarity 4K IPTV streaming service with live sports, global channels, and on-demand cinema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
